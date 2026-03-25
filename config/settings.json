@@ -1,0 +1,83 @@
+{
+    "projects": {
+        "317B2EDF-29FC-42F4-6C91-17D94C953DD7": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [
+                "31C6748D-6EF8-34E4-0B45-78A4643836D8"
+            ],
+            "dependents": [],
+            "name": "Client",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        },
+        "31C6748D-6EF8-34E4-0B45-78A4643836D8": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [],
+            "dependents": [
+                "6B7F2DA1-286E-541B-1DC8-37D22CF54A75",
+                "317B2EDF-29FC-42F4-6C91-17D94C953DD7"
+            ],
+            "name": "Lib",
+            "property-lib": true,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": false
+        },
+        "6B7F2DA1-286E-541B-1DC8-37D22CF54A75": {
+            "config-debug": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "config-release": {
+                "additionalDependencies": [],
+                "additionalIncludeDirectories": [],
+                "additionalLibraryDirectories": [],
+                "preprocessorDefinitions": []
+            },
+            "dependencies": [
+                "31C6748D-6EF8-34E4-0B45-78A4643836D8"
+            ],
+            "dependents": [],
+            "name": "Serveur",
+            "property-lib": false,
+            "property-pch": true,
+            "property-vcpkg": false,
+            "property-window": true
+        }
+    },
+    "projects_name_to_guid": {
+        "Client": "317B2EDF-29FC-42F4-6C91-17D94C953DD7",
+        "Lib": "31C6748D-6EF8-34E4-0B45-78A4643836D8",
+        "Serveur": "6B7F2DA1-286E-541B-1DC8-37D22CF54A75"
+    },
+    "solution_guid": "2E712637-49E3-5F98-773D-55377EFA5F4B",
+    "solution_name": "Multijoueur",
+    "startup_project": "Serveur",
+    "version": "2.0"
+}
